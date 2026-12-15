@@ -1,0 +1,14 @@
+{
+  "name": "schitts-creek",
+  "owner": {
+    "name": "Adam Harris"
+  },
+  "description": "Schitt's Creek GIF replies for Claude Code.",
+  "plugins": [
+    {
+      "name": "schitts-creek",
+      "source": "./",
+      "description": "Claude answers as a sentence told in captioned Schitt's Creek GIFs, joined into one GIF."
+    }
+  ]
+}

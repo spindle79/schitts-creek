@@ -1,0 +1,6 @@
+{
+  "name": "schitts-creek",
+  "version": "0.1.0",
+  "description": "Claude answers as a sentence told in captioned Schitt's Creek GIFs, joined into one GIF. Needs Claude Code with curl and ffmpeg.",
+  "author": { "name": "Adam Harris" }
+}
